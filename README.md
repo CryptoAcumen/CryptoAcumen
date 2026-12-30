@@ -2,21 +2,21 @@
 
 **Digital Asset Management | Blockchain Infrastructure | Decentralized AI**
 
-Crypto Acumen is a digital asset investment management firm and manager of Genesis Block Fund, established in 2021.
+Founded in 2021, Crypto Acumen is a digital asset investment management firm and the investment manager of Genesis Block Fund.
 
-We invest in the technologies and decentralized networks shaping the future of finance and intelligence.
+We invest in decentralized networks and infrastructure shaping the future of finance, compute and intelligence.
 
-### Areas of Interest
+### Research & Investment Focus
 
-- Digital Assets & Tokenization
-- Blockchain Infrastructure & Network Security
+- Digital Assets, Tokenization & Payments
+- Blockchain Infrastructure, Security & Governance
 - Decentralized AI & Compute
-- Validator Economics & Protocol Governance
-- Stablecoins & Digital Payments
 
 ### Our Thesis
 
-We believe the convergence of blockchain and artificial intelligence will accelerate the transition toward open, transparent and globally verifiable digital infrastructure.
+We believe the convergence of blockchain and artificial intelligence will accelerate the transition toward open, permissionless and globally verifiable infrastructure.
+
+As intelligence becomes abundant, trust, security and verifiable ownership will become increasingly valuable.
 
 ---
 
