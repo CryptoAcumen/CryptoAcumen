@@ -1,16 +1,25 @@
-## Hi there 👋
+# Crypto Acumen
 
-<!--
-**CryptoAcumen/CryptoAcumen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Digital Asset Management | Blockchain Infrastructure | Decentralized AI**
 
-Here are some ideas to get you started:
+Crypto Acumen is a digital asset investment management firm and manager of Genesis Block Fund, established in 2021.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+We invest in the technologies and decentralized networks shaping the future of finance and intelligence.
+
+### Areas of Interest
+
+- Digital Assets & Tokenization
+- Blockchain Infrastructure & Network Security
+- Decentralized AI & Compute
+- Validator Economics & Protocol Governance
+- Stablecoins & Digital Payments
+
+### Our Thesis
+
+We believe the convergence of blockchain and artificial intelligence will accelerate the transition toward open, transparent and globally verifiable digital infrastructure.
+
+---
+
+📍 Toronto, Canada
+
+[Website](https://www.cryptoacumen.io) · [LinkedIn](https://www.linkedin.com/company/cryptoacumen/)
